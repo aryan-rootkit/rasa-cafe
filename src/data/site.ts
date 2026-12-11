@@ -12,8 +12,8 @@ export const brand = {
 export const formatPrice = (price: number) => `₹${price}`;
 
 export const navLinks = [
-  { label: "Home", href: "/#home" },
   { label: "Our Story", href: "/#story" },
+  { label: "Home", href: "/#home" },
   { label: "Menu", href: "/#menu" },
   { label: "Visit", href: "/#visit" },
 ] as const;
