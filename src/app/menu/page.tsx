@@ -17,7 +17,9 @@ export default async function MenuPage() {
   const visible = menuItems.filter((item) => item.isVisible);
   const categories = menuCategories.map((cat) => ({
     ...cat,
-    items: visible.filter((item) => item.category === cat.id),
+    items: visible
+      .filter((item) => item.category === cat.id)
+      .sort((a, b) => a.price - b.price),
   })).filter((cat) => cat.items.length > 0);
 
   return (

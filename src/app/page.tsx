@@ -47,6 +47,7 @@ export default async function Home() {
   return (
     <main className="grain relative overflow-x-clip">
       <Navbar instagramUrl={settings.instagramUrl} mapsUrl={settings.mapsUrl} />
+      <StorySection images={story} />
       <HeroGallery images={hero} />
       <IntroSection />
       <TopSellers items={favouriteCards} />
@@ -54,7 +55,6 @@ export default async function Home() {
         categories={menuCategories.map(({ id, label }) => ({ id, label }))}
         items={visibleItems}
       />
-      <StorySection images={story} />
       <VisitSection settings={settings} />
       <Footer />
     </main>

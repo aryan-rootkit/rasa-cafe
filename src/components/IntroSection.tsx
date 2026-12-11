@@ -22,11 +22,11 @@ export default function IntroSection() {
             {brand.description}
           </p>
           <motion.a
-            href="#story"
+            href="#menu"
             whileHover={{ x: 4 }}
             className="mt-8 inline-flex items-center gap-2 text-[13px] tracking-[0.14em] text-ink uppercase transition-opacity hover:opacity-70"
           >
-            Discover RASA
+            Explore the menu
             <ArrowRight size={16} strokeWidth={1.5} />
           </motion.a>
         </Reveal>

@@ -24,7 +24,9 @@ export default function MenuPreview({
 }) {
   const categories = allCategories.map((cat) => ({
     ...cat,
-    items: items.filter((item) => item.category === cat.id),
+    items: items
+      .filter((item) => item.category === cat.id)
+      .sort((a, b) => a.price - b.price),
   })).filter((cat) => cat.items.length > 0);
 
   const [activeId, setActiveId] = useState<MenuCategoryId | undefined>(
