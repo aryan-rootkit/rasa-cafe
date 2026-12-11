@@ -171,7 +171,7 @@ export default function HeroGallery({ images }: { images: HeroGalleryImage[] }) 
       ref={sectionRef}
       aria-roledescription="carousel"
       aria-label="Food and café moments at RASA"
-      className="relative overflow-hidden pt-28 md:pt-32"
+      className="relative overflow-hidden pt-12 md:pt-16"
     >
       <div className="section-pad relative z-10 mx-auto max-w-7xl">
         <motion.div
